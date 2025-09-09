@@ -1,0 +1,82 @@
+.titre {
+    text-align: center;
+    color: white;
+    text-decoration: underline;
+    font-style: italic;
+}
+
+.butt{
+    text-align: center;
+}
+#play{
+    padding: 14px 40px;
+    border-radius: 8px;
+    background-color: red;
+    font-style: italic;
+    
+}
+body {
+    background-image: url("image1.webp");
+    background-attachment: scroll;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+}
+#play:hover{
+    padding: 16px 42px;
+    border-radius: 8px;
+}
+
+.box{
+    display: flex;
+    flex-flow: row;
+    justify-content: center;
+}
+
+.subox{
+    display: flex;
+    flex-flow: column;
+    justify-content: space-between;
+}
+.but{
+    padding: 14px 40px;
+    border-radius: 8px;
+}
+
+.but:hover{
+   background-color: aqua;
+   cursor: pointer; 
+}
+
+.box1{
+    display: flex;
+    flex-flow: column;
+    align-items: center;
+}
+
+.haut{
+    text-decoration: underline;
+    text-align: center;
+}
+.but{
+    padding: 14px 40px;
+    border-radius: 8px;
+    background-color: grey;
+}
+.target {
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    background-color: red;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+#score {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    font-size: 24px;
+    color: white;
+}
